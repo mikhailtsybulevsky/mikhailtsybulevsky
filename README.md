@@ -74,9 +74,11 @@
 <!-- Выбор картинок ↑↑: https://github.com/tandpfun/skill-icons --> 
 
 <br>
+
 ## Стажировка
 [<img src="/sertMiddleinRus.png" width="280px" hspace="10px" alt="Стажировка Rus">](https://github.com/mikhailtsybulevsky/mikhailtsybulevsky/blob/main/stazhurvka_certificate_ru.png)
 [<img src="/sertMiddleinRus.png" width="280px" hspace="10px" alt="Стажировка Eng">](https://github.com/mikhailtsybulevsky/mikhailtsybulevsky/blob/main/stazhurvka_certificate_en.png)
+
 <br>
 
 ## 🎒 Образование
